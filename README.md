@@ -1,6 +1,6 @@
 # Data-Dependent Low-Precision Format Selection
 
-A CS611 team project at IIT Kanpur exploring efficient selection of block-scaled numerical formats for matrix multiplication. Instead of evaluating every candidate with a full exponent search, the project compares importance-based, feature-selection, histogram-based and calibration-sampling strategies.
+This project explores data-dependent selection of low-precision numerical formats (MXFP, MXINT, and BFP) under a fixed bit budget, aiming to reduce computational overhead while preserving matrix multiplication accuracy.
 
 ## Problem statement
 
