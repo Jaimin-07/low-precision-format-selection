@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+Algo-4/W_quantized_*.npy
+Algo-3/ghs2_suite_results.csv
